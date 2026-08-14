@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Batticaloa Town Geoportal</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: "Times New Roman", Times, serif;
+            background-color: #f7f2ff;
+            color: #2d2140;
+            font-size: 17px;
+        }
+
+
+        /* HERO SECTION */
+
+        .hero {
+            position: relative;
+            width: 100%;
+        }
+
+        .hero img {
+            width: 100%;
+            height: 600px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .hero-text {
+            position: absolute;
+            top: 45px;
+            left: 0;
+            width: 100%;
+            text-align: right;
+            color: #3d1766;
+        }
+
+        .hero-text h1 {
+            font-size: 52px;
+            margin: 0;
+        }
+
+        .hero-text h2 {
+            font-size: 28px;
+            margin-top: 12px;
+            color: #4d246f;
+            border: none;
+        }
+
+        .hero-text p {
+            font-size: 19px;
+        }
+
+
+        /* NAVIGATION */
+
+        nav {
+            background-color: #604080;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 18px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+
+        /* MAIN SECTIONS */
+
+        .section {
+            background-color: white;
+            margin: 25px 50px;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #5d2d86;
+            font-size: 30px;
+            border-bottom: 2px solid #c8a6e8;
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            color: #70459a;
+            font-size: 22px;
+        }
+
+        p {
+            line-height: 1.6;
+            font-size: 17px;
+        }
+
+
+        /* MAP IMAGES */
+
+        .map-image {
+            width: 70%;
+            max-height: 500px;
+            object-fit: contain;
+            display: block;
+            margin: 20px auto;
+            border: 2px solid #d8c5ea;
+            padding: 5px;
+        }
+
+
+        /* TWO COLUMN */
+
+        .two-column {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .two-column img {
+            width: 45%;
+            max-height: 400px;
+            object-fit: contain;
+        }
+
+        .two-column div {
+            width: 55%;
+        }
+
+
+        /* HISTORY */
+
+        .timeline {
+            background-color: #f1e7fb;
+            border-left: 6px solid #7952a3;
+            padding: 12px 18px;
+            margin: 12px 0;
+        }
+
+        .timeline h3 {
+            margin: 0;
+        }
+
+
+        /* TABLE */
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table, th, td {
+            border: 1px solid #a88cc2;
+        }
+
+        th {
+            background-color: #7952a3;
+            color: white;
+            font-size: 18px;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: center;
+        }
+
+
+        /* LANDMARK CARDS */
+
+        .cards {
+            text-align: center;
+        }
+
+        .card {
+            display: inline-block;
+            vertical-align: top;
+            width: 28%;
+            min-height: 390px;
+            margin: 1.5%;
+            padding: 12px;
+            box-sizing: border-box;
+            background-color: #f2eafa;
+            border: 1px solid #cfb9e3;
+            border-radius: 8px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .card h3 {
+            font-size: 22px;
+            margin-bottom: 8px;
+        }
+
+        .card p {
+            font-size: 16px;
+        }
+
+
+        /* ECONOMY */
+
+        .economy-list {
+            background-color: #f2eafa;
+            padding: 20px 40px;
+            line-height: 2;
+        }
+
+
+        /* FOOTER */
+
+        footer {
+            background-color: #4c2d69;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        footer p {
+            margin: 5px;
+            font-size: 15px;
+        }
+
+        .footer-photo {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 8px;
+}
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- HERO IMAGE -->
+
+<div class="hero">
+
+    <img src="Batticaloa.png" alt="Batticaloa Town">
+
+    <div class="hero-text">
+
+        <h1>BATTICALOA TOWN </h1>
+
+        <h2>The Honeyed Land of Singing Fish</h2>
+
+    </div>
+
+</div>
+
+
+
+<!-- NAVIGATION -->
+
+<nav>
+
+    <a href="#about">About</a>
+
+    <a href="#location">Location</a>
+
+    <a href="#history">History</a>
+
+    <a href="#population">Population</a>
+
+    <a href="#economy">Economy</a>
+
+    <a href="#maps">Maps</a>
+
+    <a href="#landmarks">Landmarks</a>
+
+</nav>
+
+
+
+<!-- ABOUT BATTICALOA -->
+
+<div class="section" id="about">
+       
+    <div class="two-column">
+
+        <img src="batticaloa town.jpg" alt="Batticaloa Location Map">
+
+    <h2>About Batticaloa Town</h2>
+
+    <p>
+        Batticaloa is a coastal town in the Eastern Province of Sri Lanka,
+        known for its lagoon, rich cultural heritage, historic landmarks
+        and multicultural community.
+    </p>
+
+    <p>
+        The town functions as an important administrative,
+        educational and commercial centre in the Eastern region.
+    </p>
+
+
+    <h3>About this Geoportal</h3>
+
+    <p>
+        This Geoportal provides basic geographical, social and urban
+        information about Batticaloa Town. It presents maps, population
+        information, important landmarks and surrounding spatial information.
+    </p>
+
+    </div>
+
+</div>
+
+
+
+<!-- LOCATION -->
+
+<div class="section" id="location">
+
+    <h2>Location</h2>
+
+    <div class="two-column">
+
+        <img src="baticaloa-google.jpg" alt="Batticaloa Location Map">
+
+        <div>
+
+            <h3>Batticaloa, Sri Lanka</h3>
+
+            <p>
+                Batticaloa Town is located in the Batticaloa District
+                of the Eastern Province of Sri Lanka.
+            </p>
+
+            <p>
+                The town is closely connected with the Batticaloa Lagoon
+                and has developed as an important coastal urban centre.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- HISTORY -->
+
+<div class="section" id="history">
+
+    <h2>Historical Evolution</h2>
+
+
+    <div class="timeline">
+
+        <h3>Before 1500s</h3>
+
+        <p>
+            Developed as an eastern coastal settlement.
+        </p>
+
+    </div>
+
+
+    <div class="timeline">
+
+        <h3>1620s - 1638</h3>
+
+        <p>
+            The Portuguese strengthened their control over the area.
+        </p>
+
+    </div>
+
+
+    <div class="timeline">
+
+        <h3>1638 - 1796</h3>
+
+        <p>
+            The Dutch captured Batticaloa.
+        </p>
+
+    </div>
+
+
+    <div class="timeline">
+
+        <h3>1796 - 1948</h3>
+
+        <p>
+            Under British rule, connections expanded.
+        </p>
+
+    </div>
+
+
+    <div class="timeline">
+
+        <h3>1948 onwards</h3>
+
+        <p>
+            After independence, Batticaloa grew as an important
+            administrative centre of the Eastern Province.
+        </p>
+
+    </div>
+
+
+    <div class="timeline">
+
+        <h3>2026</h3>
+
+        <p>
+            The New Batticaloa Public Library was opened.
+        </p>
+
+    </div>
+
+</div>
+
+
+
+<!-- POPULATION -->
+
+<div class="section" id="population">
+
+    <h2>Population and Demography</h2>
+
+
+    <h3>Population Growth</h3>
+
+    <table>
+
+        <tr>
+            <th>Year</th>
+            <th>Population</th>
+            <th>Growth Rate</th>
+        </tr>
+
+        <tr>
+            <td>2012</td>
+            <td>86,227</td>
+            <td rowspan="2">10.3%</td>
+        </tr>
+
+        <tr>
+            <td>2024</td>
+            <td>95,107</td>
+        </tr>
+
+    </table>
+
+
+    <br>
+
+
+    <h3>Sex Composition</h3>
+
+    <table>
+
+        <tr>
+            <th>Male</th>
+            <th>Female</th>
+        </tr>
+
+        <tr>
+            <td>46.7%</td>
+            <td>53.3%</td>
+        </tr>
+
+    </table>
+
+
+    <br>
+
+
+    <h3>Ethnic Composition</h3>
+
+    <table>
+
+        <tr>
+            <th>Ethnicity</th>
+            <th>Percentage</th>
+        </tr>
+
+        <tr>
+            <td>Tamil</td>
+            <td>89.7%</td>
+        </tr>
+
+        <tr>
+            <td>Moor</td>
+            <td>6.6%</td>
+        </tr>
+
+        <tr>
+            <td>Burgher</td>
+            <td>2.5%</td>
+        </tr>
+
+        <tr>
+            <td>Sinhalese</td>
+            <td>0.9%</td>
+        </tr>
+
+        <tr>
+            <td>Indian Tamil</td>
+            <td>0.3%</td>
+        </tr>
+
+    </table>
+
+
+    <br>
+
+
+    <h3>Religious Composition</h3>
+
+    <table>
+
+        <tr>
+            <th>Religion</th>
+            <th>Percentage</th>
+        </tr>
+
+        <tr>
+            <td>Hindu</td>
+            <td>65.2%</td>
+        </tr>
+
+        <tr>
+            <td>Roman Catholic</td>
+            <td>17.4%</td>
+        </tr>
+
+        <tr>
+            <td>Other Christian</td>
+            <td>9.9%</td>
+        </tr>
+
+        <tr>
+            <td>Islam</td>
+            <td>6.8%</td>
+        </tr>
+
+        <tr>
+            <td>Buddhist</td>
+            <td>0.7%</td>
+        </tr>
+
+    </table>
+
+</div>
+
+
+
+<!-- ECONOMY -->
+
+<div class="section" id="economy">
+
+    <h2>Economy</h2>
+
+    <ul class="economy-list">
+
+        <li>
+            <b>Fisheries</b> - Lagoon and coastal fishing
+        </li>
+
+        <li>
+            <b>Agriculture</b> - Paddy and crop production
+        </li>
+
+        <li>
+            <b>Trade and Services</b> - Shops and markets
+        </li>
+
+        <li>
+            <b>Public Sector</b> - Government employment
+        </li>
+
+        <li>
+            <b>Tourism</b> - Lagoon and coastal attractions
+        </li>
+
+    </ul>
+
+</div>
+
+
+
+<!-- MAPS -->
+
+<div class="section" id="maps">
+
+    <h2>Maps and Spatial Information</h2>
+
+
+    <h3>Location Map</h3>
+
+    <img src="Base_Map-252343T-Karthikathevi R..png"
+         alt="Batticaloa Base Map"
+         class="map-image">
+
+
+    <h3>Surrounding Context</h3>
+
+    <img src="Surrounding.jpeg"
+         alt="Batticaloa Surrounding Context"
+         class="map-image">
+
+    <p>
+        The surrounding context map shows important roads,
+        buildings, public spaces and landmarks located around
+        the central area of Batticaloa Town.
+    </p>
+
+
+    <h3>Available Spatial Information</h3>
+
+    <table>
+
+        <tr>
+            <th>Data</th>
+            <th>Geometry Type</th>
+            <th>Description</th>
+        </tr>
+
+        <tr>
+            <td>Road Network</td>
+            <td>Line</td>
+            <td>Road connections within Batticaloa Town</td>
+        </tr>
+
+        <tr>
+            <td>Land Use</td>
+            <td>Polygon</td>
+            <td>Different land use categories</td>
+        </tr>
+
+        <tr>
+            <td>Buildings</td>
+            <td>Polygon</td>
+            <td>Buildings and public facilities</td>
+        </tr>
+
+        <tr>
+            <td>Landmarks</td>
+            <td>Point</td>
+            <td>Important places within Batticaloa Town</td>
+        </tr>
+
+    </table>
+
+</div>
+
+
+
+<!-- LANDMARKS -->
+
+<div class="section" id="landmarks">
+
+    <h2>Prominent Landmarks</h2>
+
+
+    <div class="cards">
+
+
+        <!-- BATTICALOA GATE -->
+
+        <div class="card">
+
+            <img src="Batticaloa Gate.jpg"
+                 alt="Batticaloa Gate">
+
+            <h3>Batticaloa Gate</h3>
+
+            <p>
+                A symbolic waterfront landmark representing
+                Batticaloa's identity, heritage and connection
+                with the lagoon landscape.
+            </p>
+
+        </div>
+
+
+
+        <!-- DUTCH FORT -->
+
+        <div class="card">
+
+            <img src="Batticaloa Dutch Fort.avif"
+                 alt="Batticaloa Dutch Fort">
+
+            <h3>Dutch Fort</h3>
+
+            <p>
+                A historic colonial fort reflecting Batticaloa's
+                Portuguese and Dutch heritage and its strategic past.
+            </p>
+
+        </div>
+
+
+
+        <!-- GANDHI PARK -->
+
+        <div class="card">
+
+            <img src="Ghandhi park.jpg"
+                 alt="Gandhi Park">
+
+            <h3>Gandhi Park</h3>
+
+            <p>
+                A central public park supporting relaxation,
+                recreation, community gatherings and social interaction
+                within Batticaloa Town.
+            </p>
+
+        </div>
+
+
+
+        <!-- FORT PARK -->
+
+        <div class="card">
+
+            <img src="Fork park.jpg"
+                 alt="Fort Park">
+
+            <h3>Fort Park</h3>
+
+            <p>
+                A small green public space near the historic fort,
+                offering relaxation and scenic surroundings.
+            </p>
+
+        </div>
+
+
+
+        <!-- WEBER STADIUM -->
+
+        <div class="card">
+
+            <img src="Weber Ground.webp"
+                 alt="Weber Stadium">
+
+            <h3>Weber Stadium</h3>
+
+            <p>
+                A major sports ground in Batticaloa used for athletics,
+                competitions, training and community sporting events.
+            </p>
+
+        </div>
+
+
+
+        <!-- BATTICALOA TOWN -->
+
+        <div class="card">
+
+            <img src="Batticaloa.png"
+                 alt="Batticaloa Town">
+
+            <h3>Batticaloa Town</h3>
+
+            <p>
+                A coastal urban centre well known for its lagoon,
+                cultural heritage and unique urban landscape.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+
+
+<!-- FOOTER -->
+
+<footer>
+    
+
+    <p><b>Karthikathevi R. (252343T)</b></p>
+
+    <p>
+        BSc (Hons) Urban Informatics and Planning
+    </p>
+
+    <p>
+        Department of Town and Country Planning |
+        University of Moratuwa
+    </p>
+    
+            
+</footer>
+
+
+</body>
+
+</html>
